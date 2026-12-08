@@ -71,7 +71,7 @@ Update `.env` with your Scalekit and identity provider credentials:
 
 ```bash
 # Scalekit Configuration
-SCALEKIT_ENV_URL=your_env_url
+SCALEKIT_ENVIRONMENT_URL=your_env_url
 SCALEKIT_CLIENT_ID=your_client_id
 SCALEKIT_CLIENT_SECRET=your_client_secret
 
@@ -106,10 +106,10 @@ AZURE_TENANT_ID=your_azure_tenant_id
 ## 🔗 Helpful Links
 
 ### 📖 Quickstart Guides
-- [**SSO Integration**](https://docs.scalekit.com/sso/quickstart/) - Implement enterprise Single Sign-on
-- [**Full Stack Auth**](https://docs.scalekit.com/fsa/quickstart/) - Complete authentication solution
-- [**SCIM Provisioning**](https://docs.scalekit.com/directory/) - User lifecycle management
-- [**Social Logins**](https://docs.scalekit.com/social-logins/quickstart/) - Popular social identity providers
+- [**SSO Integration**](https://docs.scalekit.com/authenticate/sso/add-modular-sso/) - Implement enterprise Single Sign-on
+- [**Full Stack Auth**](https://docs.scalekit.com/authenticate/fsa/quickstart/) - Complete authentication solution
+- [**SCIM Provisioning**](https://docs.scalekit.com/directory/scim/quickstart/) - User lifecycle management
+- [**Social Logins**](https://docs.scalekit.com/authenticate/auth-methods/social-logins/) - Popular social identity providers
 
 ### 📚 Documentation & Reference
 - [**API Reference**](https://docs.scalekit.com/apis) - Complete API documentation
@@ -117,9 +117,9 @@ AZURE_TENANT_ID=your_azure_tenant_id
 - [**API Authentication Guide**](https://docs.scalekit.com/guides/authenticate-scalekit-api/) - Secure API access
 
 ### 🛠️ Additional Resources
-- [**Setup Guide**](https://docs.scalekit.com/guides/setup-scalekit/) - Initial platform configuration
-- [**Code Examples**](https://docs.scalekit.com/directory/code-examples/) - Ready-to-use code snippets
-- [**Admin Portal Guide**](https://docs.scalekit.com/directory/guides/admin-portal/) - Administrative interface
+- [**Setup Guide**](https://docs.scalekit.com/authenticate/set-up-scalekit/) - Initial platform configuration
+- [**Code Examples**](https://docs.scalekit.com/directory/code-samples/) - Ready-to-use code snippets
+- [**Admin Portal Guide**](https://docs.scalekit.com/authenticate/sso/admin-portal/) - Administrative interface
 
 ## 🤝 Contributing
 

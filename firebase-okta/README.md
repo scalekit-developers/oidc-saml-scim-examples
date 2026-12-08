@@ -65,8 +65,8 @@ firebase-saml-demo/
 1. Clone the repository
 
     ```bash
-    git clone <repository-url>
-    cd firebase-okta
+    git clone https://github.com/scalekit-developers/oidc-saml-scim-examples.git
+    cd oidc-saml-scim-examples/firebase-okta
     ```
 
 2. Create and activate virtual environment

@@ -14,8 +14,8 @@ This is an app to understand how to configure Okta SAML for login. This is built
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/scalekit-inc/auth-examples.git
-   cd okta-saml
+   git clone https://github.com/scalekit-developers/oidc-saml-scim-examples.git
+   cd oidc-saml-scim-examples/okta-saml
    ```
 
 2. Install the required dependencies:
